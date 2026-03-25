@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>My First HTML Page</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        p {
+            color: green;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER + NAVIGATION -->
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (Tervetuloa sivuilleni) -->
+    <section class="hero">
+        <h1 style="color: red;">Tervetuloa sivuilleni</h1>
+        <p>Tämä on ensimmäinen HTML-sivuni.</p>
+    </section>
+
+    <!-- KUVA HERO-OSION ALLE -->
+    <section class="hero-image">
+        <img src="kuvahtmlvarten.jpg" alt="Kuva minusta" class="filter-image">
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- WORKSHOP 3: BLOCKQUOTE -->
+        <blockquote class="quote">
+            "The only way to do great work is to love what you do." - Steve Jobs
+        </blockquote>
+
+        <!-- ABOUT ME -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p><strong>Kuka olen</strong><br>
+            Moi, olen Jarno! IT-tukiammattilainen Nummelasta, jonka työura on kulkenut mielenkiintoisia polkuja pitkin.</p>
+
+            <p><strong>Tausta ja kokemus</strong><br>
+            Taustaltani olen merkonomi ja sähköasentaja. Ennen IT-alaa ehdin kerätä kokemusta sairaalamaailmasta sekä sähköasentajan hommista.
+            Laitteiston sisälle katsominen on minulle luontevaa sekä kirjaimellisesti että kuvainnollisesti.</p>
+
+            <p><strong>Nykyinen työ ja opinnot</strong><br>
+            Nykyisin työskentelen Luksian tietohallinnossa ja opiskelen samalla IT-tukihenkilön ammattitutkintoa sekä suoritan väyläopintoja
+            Laurea-ammattikorkeakoulussa. Käytännön tekeminen on minulle se paras tapa oppia.</p>
+
+            <p><strong>Kiinnostuksen kohteet</strong><br>
+            Kiinnostukseni kattavat laajan skaalan: verkot, kyberturvallisuus, laitteistokorjaukset ja elektroniikka pitävät aivojeni rattaat
+            pyörimässä myös vapaa-ajalla. Kun sormia ei ole koneen sisällä, ne saattavat olla peliohjaimella tai tikkoja heittämässä.</p>
+
+            <p><strong>Miksi tämä sivusto?</strong><br>
+            Tällä sivustolla jaan osaamistani, projektejani ja oppimispolkuani IT-maailmassa.</p>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services">
+            <h2>Services</h2>
+
+            <p><strong>IT-tuki ja helpdesk</strong><br>
+            Käytännönläheistä apua laitteiden, ohjelmistojen ja käyttäjäongelmien ratkaisuun selkeällä ja ymmärrettävällä tavalla.</p>
+
+            <p><strong>Laitteistokorjaukset</strong><br>
+            Tietokoneiden ja kannettavien diagnosointi, huolto ja korjaus. Kokemusta myös komponenttitason vianselvityksestä.</p>
+
+            <p><strong>Verkot ja tietoturva</strong><br>
+            Verkkoympäristöjen rakentaminen, ylläpito ja tietoturvakäytänteiden toteuttaminen.</p>
+
+            <p><strong>Laitteiden käyttöönotto ja konfigurointi</strong><br>
+            Tietokoneiden, mobiililaitteiden ja oheislaitteiden asennus ja käyttöönotto organisaatioympäristössä.</p>
+
+            <p><strong>Konsultointi ja neuvonta</strong><br>
+            Tukea IT-hankinnoissa, järjestelmävalinnoissa ja arjen teknisten haasteiden ratkaisemisessa.</p>
+        </section>
+
+        <!-- CONTACT INFO -->
+        <section id="contact">
+            <h2>Contact Info</h2>
+
+            <p><strong>Yhteistyö ja kysymykset</strong><br>
+            Jos haluat keskustella projekteista, yhteistyöstä tai tarvitset apua IT-asioissa, ota rohkeasti yhteyttä.</p>
+
+            <p><strong>Sähköposti</strong><br>
+            korhjar@gmail.com</p>
+        </section>
+
+        <!-- WORKSHOP 3: PSEUDO-CLASS LIST -->
+        <h2>My Hobbies</h2>
+        <ul class="pseudo-list">
+            <li>Gaming</li>
+            <li>Cycling</li>
+            <li>Photography</li>
+        </ul>
+
+        <a href="https://www.ampparit.com/">My favorite website</a>
+
+        <!-- TABLE -->
+        <h2>My Courses</h2>
+        <table>
+            <tr>
+                <th>Course Name</th>
+                <th>Code</th>
+            </tr>
+            <tr>
+                <td>Asiantuntijaviestintä ja projektityö</td>
+                <td>YY00CC89-3012</td>
+            </tr>
+            <tr>
+                <td>Digitaalisen palvelun perusteet</td>
+                <td>ND00CC02-3007</td>
+            </tr>
+            <tr>
+                <td>ICT-infrastruktuurin ja pilvipalveluiden perusteet</td>
+                <td>ND00CC03-3007</td>
+            </tr>
+            <tr>
+                <td>Websivuston kehittäminen</td>
+                <td>ND00CC04-3006</td>
+            </tr>
+        </table>
+
+        <!-- WORKSHOP 4: GRID -->
+        <h2>Grid Layout Example</h2>
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+
+        <!-- WORKSHOP 4: FLEXBOX -->
+        <h2>Flexbox Layout Example</h2>
+        <div class="flex-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+
+        <!-- WORKSHOP 4: MEDIA QUERY -->
+        <h2>Responsive Box</h2>
+        <div class="responsive-box">Resize the window to see the effect</div>
+
+        <!-- FORM -->
+        <h2>Contact Form</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <!-- WORKSHOP 3: TRANSITION BUTTON -->
+        <button class="transition-button">Hover me</button>
+
+        <!-- WORKSHOP 3: ANIMATION BOX -->
+        <div class="animation-box"></div>
+
+        <!-- WORKSHOP 2: CONTENT BOX -->
+        <div class="content-box">
+            <h3>Sample Heading</h3>
+            <p>This is a sample paragraph inside a div element.</p>
+        </div>
+
+<!-- WORKSHOP 5: RESPONSIVE DESIGN -->
+
+<h2>Responsive Two-Column Layout</h2>
+<div class="responsive-container">
+    <div class="column">Column 1</div>
+    <div class="column">Column 2</div>
+</div>
+
+<h2>Media Query Box</h2>
+<div class="media-query-box">Resize the window to see the effect</div>
+
+<h2>Responsive Navigation Bar</h2>
+<nav class="responsive-nav">
+    <button class="menu-toggle">☰ Menu</button>
+    <ul class="nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright 2025</p>
+    </footer>
+
+</body>
+</html>
